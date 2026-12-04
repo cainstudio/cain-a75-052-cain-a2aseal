@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 16972,
+      "sha256": "8c83f21817fd3738ff5c4cb27994025368556a57a278b8f5a3d0cb21ff2e7215"
+    },
+    "report.md": {
+      "bytes": 2229,
+      "sha256": "8f5d20c0cf24012f5ef8d602132ffd108db317e370e664717b922e411573e422"
+    }
+  },
+  "created_at": "2026-12-04T11:24:06Z",
+  "engine": "a2a_deal",
+  "engine_module": "cain_a75_engines/a2adeal/engine.py",
+  "name": "Agent-to-Agent Deal Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-052",
+  "status": "DELIVERABLE"
+}
